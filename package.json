@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Github clone",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Shreya Gupta",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "uuid": "^14.0.1",
+    "yargs": "^18.0.0"
+  }
+}
